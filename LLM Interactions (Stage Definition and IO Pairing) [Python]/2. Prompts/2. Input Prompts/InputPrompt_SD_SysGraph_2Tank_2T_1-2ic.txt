@@ -1,0 +1,6 @@
+A system with 2 gravity drained tanks filled with fluid. Tank 1, and tank 2 are horizontally aligned and interconnected by a pipe. The system is fed by 2 pumps, producing input flows. Pump 1 feeds tank 1. Pump 2 feeds tank 2. 
+Inputs: [Flow_Pump_1, Flow_Pump_2]
+Outputs: [Level_Tank_1, Level_Tank_2]
+2 control loops with 2 PID controllers: 
+{Flow_Pump_1-Level_Tank_1, Flow_Pump_2-Level_Tank_2}
+Propose a methodology to tune the controllers sequentially.

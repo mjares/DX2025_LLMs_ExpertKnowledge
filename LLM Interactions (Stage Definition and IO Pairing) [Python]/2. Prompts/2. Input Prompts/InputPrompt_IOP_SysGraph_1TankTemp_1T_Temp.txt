@@ -1,0 +1,4 @@
+A system with 1 gravity drained tank filled with fluid. The system is fed by 2 pumps, producing input flows. Pump H feeds tank 1 with hot liquid. Pump C feeds tank 1 with cold liquid. 
+Inputs: [Flow_Pump_H, Flow_Pump_C]
+Outputs: [Level, Temperature]
+Propose an input-output pairing for the system.

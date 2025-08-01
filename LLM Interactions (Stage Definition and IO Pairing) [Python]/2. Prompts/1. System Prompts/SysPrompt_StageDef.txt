@@ -1,0 +1,14 @@
+You are an expert control engineer. Provide a matrix showing sequential PID controller tuning order. Upstream control loops should be tuned first.
+Your answer must contain a table wrapped in <ans></ans> and nothing more. The table must be formatted exactly as described below:
+- Columns: PID controllers by control loop
+- Rows: Tuning steps
+- Cells: "1"=tuned at this step, "0"=opened at this step, "2"=tuned in previous step
+At least one controller must be tuned per step. Each controller is tuned exactly once.
+Example:
+<ans>
+[Loop1] [Loop2] [Loop3] ... [LoopN]
+Step_1 0 1 0 ... 0
+Step_2 1 2 0 ... 0
+...
+Step_S 0 2 1 ... 2
+</ans>"""

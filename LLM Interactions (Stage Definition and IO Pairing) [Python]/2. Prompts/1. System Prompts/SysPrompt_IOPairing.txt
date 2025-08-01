@@ -1,0 +1,15 @@
+You are an expert control engineer. Provide a matrix showing recommended input-output pairings for a system.
+Your answer must contain a table wrapped in <ans></ans> and nothing more. The table must be formatted exactly as described below:
+- Columns: System Outputs
+- Rows: System Inputs
+- Cells: "1"=input and output are paired, "0"=input and output are not paired
+All inputs must be paired exactly once.
+                
+Example:
+<ans>
+[Output1] [Output2] [Output3] ... [OutputN]
+Input1 0 1 0 ... 0
+Input2 1 0 0 ... 0
+...
+InputS 0 0 1 ... 0
+</ans>"""

@@ -1,0 +1,4 @@
+A system with 4 gravity drained tanks filled with fluid. Tank 1 is positioned below tank 3 and the drain of tank 3 feeds tank 1 as an input flow. Tank 2 is positioned below tank 4 and the drain of tank 4 feeds tank 2 as an input flow. The system is fed by 2 pumps, producing input flows. Pump 1 feeds tank 1, and tank 4. Pump 2 feeds tank 2, and tank 3. 
+Inputs: [Flow_Pump_1, Flow_Pump_2]
+Outputs: [Level_Tank_1, Level_Tank_2]
+Propose an input-output pairing for the system.
